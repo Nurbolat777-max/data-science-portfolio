@@ -137,6 +137,7 @@ A **13-table** database in third normal form for school olympiads in Kazakhstan,
 **SDU University** · 3rd year
 Relevant courses: Modern Regression Analysis, Bayesian Statistics, Databases
 
+- **[PACT: Program in Algorithmic and Combinatorial Thinking](https://algorithmicthinking.org/)** (2025): intensive proof-based course in theoretical computer science (algorithms and combinatorics)
 - **IELTS Academic:** 6.5
 - **Data Science Hackathon 2021** certificate: problem solving, data analysis, data visualization and machine learning (edLight Digital, Nov 2021)
 
