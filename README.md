@@ -149,6 +149,8 @@ Relevant courses: Modern Regression Analysis, Bayesian Statistics, Databases
 
 <a href="https://github.com/Nurbolat777-max"><img src="https://img.shields.io/badge/GitHub-Nurbolat777--max-181717?style=flat-square&logo=github" alt="GitHub"></a>
 
+📧 [sernurbolat@gmail.com](mailto:sernurbolat@gmail.com) · 📞 +7 707 717 11 04
+
 <details>
 <summary><b>Reproduce the projects</b></summary>
 
